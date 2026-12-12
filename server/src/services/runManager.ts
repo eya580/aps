@@ -12,8 +12,7 @@ import { indicateursEntrepot } from '../evaluation/compare.js';
 import { construireMatrices, type DepotMatrices } from './matrices.js';
 import { chargerScenario, enregistrerFront, enregistrerRun } from './storage.js';
 
-const EXT = import.meta.url.endsWith('.ts') ? '.ts' : '.js';
-const URL_WORKER = new URL(`../solvers/worker${EXT}`, import.meta.url);
+const URL_WORKER = new URL('../solvers/worker-bootstrap.mjs', import.meta.url);
 const NB_SLOTS = Math.max(1, Math.min(4, cpus().length - 1));
 const ORDRE: Methode[] = ['weighted_sum', 'eps_constraint', 'pls', 'nsga2'];
 
@@ -82,7 +81,7 @@ function executerTache(ri: RunInterne, t: Tache, m: DepotMatrices, seeds: number
     seeds,
   };
   return new Promise((resolve) => {
-    const w = new Worker(URL_WORKER, { workerData: { methode: t.methode, input }, execArgv: EXT === '.ts' ? process.execArgv : [] });
+    const w = new Worker(URL_WORKER, { workerData: { methode: t.methode, input } });
     ri.workers.add(w);
     let fini = false;
     const terminer = (f: Front) => {
