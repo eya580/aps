@@ -4,6 +4,7 @@
  * de point de départ à NSGA-II et à la recherche locale de Pareto.
  */
 import { randomUUID } from 'node:crypto';
+import { createRequire } from 'node:module';
 import { cpus } from 'node:os';
 import { Worker } from 'node:worker_threads';
 import type { Front, Methode, Run, RunRequest } from '@aps/shared';
@@ -12,7 +13,12 @@ import { indicateursEntrepot } from '../evaluation/compare.js';
 import { construireMatrices, type DepotMatrices } from './matrices.js';
 import { chargerScenario, enregistrerFront, enregistrerRun } from './storage.js';
 
-const URL_WORKER = new URL('../solvers/worker-bootstrap.mjs', import.meta.url);
+const _require = createRequire(import.meta.url);
+const EXT = import.meta.url.endsWith('.ts') ? '.ts' : '.js';
+const URL_WORKER = new URL(`../solvers/worker${EXT}`, import.meta.url);
+const WORKER_EXEC_ARGV: string[] = EXT === '.ts'
+  ? [`--import=file://${_require.resolve('tsx/esm')}`]
+  : [];
 const NB_SLOTS = Math.max(1, Math.min(4, cpus().length - 1));
 const ORDRE: Methode[] = ['weighted_sum', 'eps_constraint', 'pls', 'nsga2'];
 
@@ -81,7 +87,7 @@ function executerTache(ri: RunInterne, t: Tache, m: DepotMatrices, seeds: number
     seeds,
   };
   return new Promise((resolve) => {
-    const w = new Worker(URL_WORKER, { workerData: { methode: t.methode, input } });
+    const w = new Worker(URL_WORKER, { workerData: { methode: t.methode, input }, execArgv: WORKER_EXEC_ARGV });
     ri.workers.add(w);
     let fini = false;
     const terminer = (f: Front) => {
