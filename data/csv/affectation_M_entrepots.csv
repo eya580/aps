@@ -1,0 +1,6 @@
+id,nom,lat,lon,capacite,scenario_id
+E01,Tunis,36.806,10.181,689,TN-M-seed2026
+E02,Sousse,35.825,10.608,689,TN-M-seed2026
+E03,Sfax,34.74,10.76,689,TN-M-seed2026
+E04,Bizerte,37.274,9.873,689,TN-M-seed2026
+E05,Gabes,33.881,10.098,689,TN-M-seed2026

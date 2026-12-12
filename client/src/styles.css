@@ -1,0 +1,12 @@
+/* Numéros d'ordre de visite affichés dans les cercles de la carte */
+.leaflet-tooltip.numero {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: #fff;
+  font: 700 10px sans-serif;
+  padding: 0;
+}
+.leaflet-tooltip.numero::before {
+  display: none;
+}

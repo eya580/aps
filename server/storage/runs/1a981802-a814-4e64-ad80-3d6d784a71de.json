@@ -1,0 +1,269 @@
+{
+  "id": "1a981802-a814-4e64-ad80-3d6d784a71de",
+  "requete": {
+    "scenario_id": "TN-M-seed2026-variante",
+    "entrepots": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "methodes": [
+      "weighted_sum",
+      "nsga2",
+      "eps_constraint",
+      "pls"
+    ],
+    "limite_temps_s": 3600,
+    "parametres": {
+      "weighted_sum": {
+        "pas_lambda": 0.05
+      },
+      "nsga2": {
+        "population": 100,
+        "generations": 300,
+        "p_croisement": 0.9,
+        "p_mutation": 0.2,
+        "graine": 2026,
+        "part_initiale_m1": 0.2
+      },
+      "eps_constraint": {
+        "pas_min": 0.01,
+        "n_max": 12
+      },
+      "pls": {
+        "taille_archive_max": 300
+      }
+    }
+  },
+  "statut": "termine",
+  "progression": 1,
+  "fronts": [
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E02",
+      "methode": "weighted_sum",
+      "solutions": [],
+      "temps_s": 0.266,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E01",
+      "methode": "weighted_sum",
+      "solutions": [],
+      "temps_s": 0.269,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E03",
+      "methode": "weighted_sum",
+      "solutions": [],
+      "temps_s": 0.27,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E04",
+      "methode": "weighted_sum",
+      "solutions": [],
+      "temps_s": 0.272,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E01",
+      "methode": "nsga2",
+      "solutions": [],
+      "temps_s": 0.243,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E01",
+      "methode": "pls",
+      "solutions": [],
+      "temps_s": 0.246,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E01",
+      "methode": "eps_constraint",
+      "solutions": [],
+      "temps_s": 0.25,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E02",
+      "methode": "eps_constraint",
+      "solutions": [],
+      "temps_s": 0.253,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E02",
+      "methode": "pls",
+      "solutions": [],
+      "temps_s": 0.232,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E03",
+      "methode": "eps_constraint",
+      "solutions": [],
+      "temps_s": 0.23,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E02",
+      "methode": "nsga2",
+      "solutions": [],
+      "temps_s": 0.236,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E03",
+      "methode": "pls",
+      "solutions": [],
+      "temps_s": 0.239,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E03",
+      "methode": "nsga2",
+      "solutions": [],
+      "temps_s": 0.293,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E04",
+      "methode": "eps_constraint",
+      "solutions": [],
+      "temps_s": 0.293,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E04",
+      "methode": "pls",
+      "solutions": [],
+      "temps_s": 0.292,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E04",
+      "methode": "nsga2",
+      "solutions": [],
+      "temps_s": 0.289,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E05",
+      "methode": "weighted_sum",
+      "solutions": [],
+      "temps_s": 0.179,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E05",
+      "methode": "nsga2",
+      "solutions": [],
+      "temps_s": 0.208,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E05",
+      "methode": "eps_constraint",
+      "solutions": [],
+      "temps_s": 0.21,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    },
+    {
+      "scenario_id": "TN-M-seed2026-variante",
+      "entrepot": "E05",
+      "methode": "pls",
+      "solutions": [],
+      "temps_s": 0.209,
+      "statut": "erreur",
+      "message": "Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+      "run_id": "1a981802-a814-4e64-ad80-3d6d784a71de"
+    }
+  ],
+  "indicateurs": [],
+  "erreurs": [
+    "E02 / weighted_sum : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E01 / weighted_sum : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E03 / weighted_sum : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E04 / weighted_sum : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E01 / nsga2 : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E01 / pls : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E01 / eps_constraint : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E02 / eps_constraint : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E02 / pls : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E03 / eps_constraint : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E02 / nsga2 : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E03 / pls : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E03 / nsga2 : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E04 / eps_constraint : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E04 / pls : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E04 / nsga2 : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E05 / weighted_sum : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E05 / nsga2 : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E05 / eps_constraint : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts",
+    "E05 / pls : Cannot find module 'C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\index.js' imported from C:\\Users\\ayaas\\Downloads\\aps-module2\\aps-module2\\server\\src\\solvers\\worker.ts"
+  ],
+  "debut": "2026-12-11T14:51:13.184Z",
+  "fin": "2026-12-11T14:51:14.617Z"
+}

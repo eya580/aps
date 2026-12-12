@@ -1,0 +1,203 @@
+{
+  "scenario_id": "TN-S-seed2026",
+  "source": "B - données générées (cahier des charges, section 6)",
+  "graine": 2026,
+  "graine_matrices": 2027,
+  "methode_affectation": "glouton par regret, coût = distance haversine (km) x demande",
+  "cout_affectation": 36941.0,
+  "facteur_capacite": 1.488,
+  "parametres_matrices": {
+    "distance": "haversine (km) x facteur_detour",
+    "facteur_detour": 1.25,
+    "vitesse_kmh": 60.0,
+    "congestion_min": 1.0,
+    "congestion_max": 1.5,
+    "matrice_asymetrique": false,
+    "temps_service_min": 10.0
+  },
+  "entrepots": [
+    {
+      "id": "E01",
+      "nom": "Tunis",
+      "lat": 36.806,
+      "lon": 10.181,
+      "capacite": 597
+    },
+    {
+      "id": "E02",
+      "nom": "Sousse",
+      "lat": 35.825,
+      "lon": 10.608,
+      "capacite": 597
+    },
+    {
+      "id": "E03",
+      "nom": "Sfax",
+      "lat": 34.74,
+      "lon": 10.76,
+      "capacite": 597
+    }
+  ],
+  "points_de_vente": [
+    {
+      "id": "PDV001",
+      "ville": "Ariana",
+      "lat": 36.87443,
+      "lon": 10.02726,
+      "demande": 17,
+      "entrepot": "E01"
+    },
+    {
+      "id": "PDV002",
+      "ville": "Sousse",
+      "lat": 35.79248,
+      "lon": 10.54816,
+      "demande": 43,
+      "entrepot": "E02"
+    },
+    {
+      "id": "PDV003",
+      "ville": "Ariana",
+      "lat": 36.84394,
+      "lon": 10.14419,
+      "demande": 25,
+      "entrepot": "E01"
+    },
+    {
+      "id": "PDV004",
+      "ville": "Sidi Bouzid",
+      "lat": 35.03615,
+      "lon": 9.47402,
+      "demande": 97,
+      "entrepot": "E03"
+    },
+    {
+      "id": "PDV005",
+      "ville": "Sfax",
+      "lat": 34.71316,
+      "lon": 10.67174,
+      "demande": 51,
+      "entrepot": "E03"
+    },
+    {
+      "id": "PDV006",
+      "ville": "Ben Arous",
+      "lat": 36.65753,
+      "lon": 10.18659,
+      "demande": 40,
+      "entrepot": "E01"
+    },
+    {
+      "id": "PDV007",
+      "ville": "Sousse",
+      "lat": 35.79606,
+      "lon": 10.55959,
+      "demande": 52,
+      "entrepot": "E02"
+    },
+    {
+      "id": "PDV008",
+      "ville": "Sousse",
+      "lat": 35.76721,
+      "lon": 10.66437,
+      "demande": 50,
+      "entrepot": "E02"
+    },
+    {
+      "id": "PDV009",
+      "ville": "Sousse",
+      "lat": 35.8205,
+      "lon": 10.48813,
+      "demande": 95,
+      "entrepot": "E02"
+    },
+    {
+      "id": "PDV010",
+      "ville": "Jendouba",
+      "lat": 36.58109,
+      "lon": 8.83837,
+      "demande": 89,
+      "entrepot": "E01"
+    },
+    {
+      "id": "PDV011",
+      "ville": "Mahdia",
+      "lat": 35.43687,
+      "lon": 11.03792,
+      "demande": 48,
+      "entrepot": "E02"
+    },
+    {
+      "id": "PDV012",
+      "ville": "Ben Arous",
+      "lat": 36.77039,
+      "lon": 10.28137,
+      "demande": 91,
+      "entrepot": "E01"
+    },
+    {
+      "id": "PDV013",
+      "ville": "Ben Arous",
+      "lat": 36.70232,
+      "lon": 10.16219,
+      "demande": 59,
+      "entrepot": "E01"
+    },
+    {
+      "id": "PDV014",
+      "ville": "Sfax",
+      "lat": 34.79318,
+      "lon": 10.85284,
+      "demande": 54,
+      "entrepot": "E03"
+    },
+    {
+      "id": "PDV015",
+      "ville": "Sfax",
+      "lat": 34.90357,
+      "lon": 10.92056,
+      "demande": 77,
+      "entrepot": "E03"
+    },
+    {
+      "id": "PDV016",
+      "ville": "Monastir",
+      "lat": 35.70017,
+      "lon": 10.84961,
+      "demande": 55,
+      "entrepot": "E02"
+    },
+    {
+      "id": "PDV017",
+      "ville": "Sousse",
+      "lat": 35.8087,
+      "lon": 10.54967,
+      "demande": 89,
+      "entrepot": "E02"
+    },
+    {
+      "id": "PDV018",
+      "ville": "Ben Arous",
+      "lat": 36.70666,
+      "lon": 10.15102,
+      "demande": 57,
+      "entrepot": "E01"
+    },
+    {
+      "id": "PDV019",
+      "ville": "Tunis",
+      "lat": 36.7319,
+      "lon": 10.01982,
+      "demande": 77,
+      "entrepot": "E01"
+    },
+    {
+      "id": "PDV020",
+      "ville": "Sfax",
+      "lat": 34.7144,
+      "lon": 10.718,
+      "demande": 38,
+      "entrepot": "E03"
+    }
+  ]
+}

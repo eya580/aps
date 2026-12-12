@@ -1,0 +1,24 @@
+{
+  "name": "aps-module2",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Projet APS - Module 2 : tournées bi-objectif (distance, temps) par entrepôt",
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "test": "npm run test -w server",
+    "experiment": "npm run experiment -w server --"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

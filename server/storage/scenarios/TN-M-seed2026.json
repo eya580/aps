@@ -1,0 +1,458 @@
+{
+  "instance": {
+    "scenario_id": "TN-M-seed2026",
+    "source": "B - données générées (cahier des charges, section 6)",
+    "graine": 2026,
+    "graine_matrices": 2027,
+    "methode_affectation": "glouton par regret, coût = distance haversine (km) x demande",
+    "cout_affectation": 123838.3,
+    "parametres_matrices": {
+      "facteur_detour": 1.25,
+      "vitesse_kmh": 60,
+      "congestion_min": 1,
+      "congestion_max": 1.5,
+      "matrice_asymetrique": true,
+      "temps_service_min": 10
+    },
+    "entrepots": [
+      {
+        "id": "E01",
+        "nom": "Tunis",
+        "lat": 36.806,
+        "lon": 10.181,
+        "capacite": 689
+      },
+      {
+        "id": "E02",
+        "nom": "Sousse",
+        "lat": 35.825,
+        "lon": 10.608,
+        "capacite": 689
+      },
+      {
+        "id": "E03",
+        "nom": "Sfax",
+        "lat": 34.74,
+        "lon": 10.76,
+        "capacite": 689
+      },
+      {
+        "id": "E04",
+        "nom": "Bizerte",
+        "lat": 37.274,
+        "lon": 9.873,
+        "capacite": 689
+      },
+      {
+        "id": "E05",
+        "nom": "Gabes",
+        "lat": 33.881,
+        "lon": 10.098,
+        "capacite": 689
+      }
+    ],
+    "points_de_vente": [
+      {
+        "id": "PDV001",
+        "ville": "Mahdia",
+        "lat": 35.38555,
+        "lon": 10.94109,
+        "demande": 19,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV002",
+        "ville": "Tunis",
+        "lat": 36.8572,
+        "lon": 10.15185,
+        "demande": 96,
+        "entrepot": "E01"
+      },
+      {
+        "id": "PDV003",
+        "ville": "Nabeul",
+        "lat": 36.43087,
+        "lon": 10.79008,
+        "demande": 42,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV004",
+        "ville": "Kairouan",
+        "lat": 35.63686,
+        "lon": 10.10401,
+        "demande": 11,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV005",
+        "ville": "Zaghouan",
+        "lat": 36.42239,
+        "lon": 10.05363,
+        "demande": 32,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV006",
+        "ville": "Gafsa",
+        "lat": 34.37878,
+        "lon": 8.82741,
+        "demande": 81,
+        "entrepot": "E05"
+      },
+      {
+        "id": "PDV007",
+        "ville": "Zaghouan",
+        "lat": 36.28257,
+        "lon": 10.01363,
+        "demande": 76,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV008",
+        "ville": "Ariana",
+        "lat": 36.98199,
+        "lon": 10.13324,
+        "demande": 84,
+        "entrepot": "E04"
+      },
+      {
+        "id": "PDV009",
+        "ville": "Jendouba",
+        "lat": 36.43621,
+        "lon": 8.70672,
+        "demande": 63,
+        "entrepot": "E04"
+      },
+      {
+        "id": "PDV010",
+        "ville": "Gafsa",
+        "lat": 34.48683,
+        "lon": 8.75503,
+        "demande": 87,
+        "entrepot": "E05"
+      },
+      {
+        "id": "PDV011",
+        "ville": "Sousse",
+        "lat": 35.82187,
+        "lon": 10.56745,
+        "demande": 52,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV012",
+        "ville": "Tunis",
+        "lat": 36.85887,
+        "lon": 10.06386,
+        "demande": 35,
+        "entrepot": "E04"
+      },
+      {
+        "id": "PDV013",
+        "ville": "Ben Arous",
+        "lat": 36.74688,
+        "lon": 10.17718,
+        "demande": 100,
+        "entrepot": "E01"
+      },
+      {
+        "id": "PDV014",
+        "ville": "Sousse",
+        "lat": 35.74383,
+        "lon": 10.62354,
+        "demande": 90,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV015",
+        "ville": "Ariana",
+        "lat": 36.88764,
+        "lon": 10.2383,
+        "demande": 33,
+        "entrepot": "E04"
+      },
+      {
+        "id": "PDV016",
+        "ville": "Gabes",
+        "lat": 33.93234,
+        "lon": 10.10042,
+        "demande": 53,
+        "entrepot": "E05"
+      },
+      {
+        "id": "PDV017",
+        "ville": "Jendouba",
+        "lat": 36.51274,
+        "lon": 8.89365,
+        "demande": 51,
+        "entrepot": "E04"
+      },
+      {
+        "id": "PDV018",
+        "ville": "Medenine",
+        "lat": 33.22777,
+        "lon": 10.4029,
+        "demande": 69,
+        "entrepot": "E05"
+      },
+      {
+        "id": "PDV019",
+        "ville": "Beja",
+        "lat": 36.6421,
+        "lon": 9.14833,
+        "demande": 22,
+        "entrepot": "E04"
+      },
+      {
+        "id": "PDV020",
+        "ville": "Sousse",
+        "lat": 35.91746,
+        "lon": 10.50059,
+        "demande": 19,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV021",
+        "ville": "Ariana",
+        "lat": 36.95098,
+        "lon": 10.06081,
+        "demande": 79,
+        "entrepot": "E04"
+      },
+      {
+        "id": "PDV022",
+        "ville": "Zaghouan",
+        "lat": 36.34307,
+        "lon": 10.24868,
+        "demande": 34,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV023",
+        "ville": "Ben Arous",
+        "lat": 36.77309,
+        "lon": 10.21794,
+        "demande": 32,
+        "entrepot": "E01"
+      },
+      {
+        "id": "PDV024",
+        "ville": "Sfax",
+        "lat": 34.73566,
+        "lon": 10.69265,
+        "demande": 81,
+        "entrepot": "E03"
+      },
+      {
+        "id": "PDV025",
+        "ville": "Gabes",
+        "lat": 33.92095,
+        "lon": 9.95015,
+        "demande": 53,
+        "entrepot": "E05"
+      },
+      {
+        "id": "PDV026",
+        "ville": "Sousse",
+        "lat": 35.83981,
+        "lon": 10.62198,
+        "demande": 81,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV027",
+        "ville": "Tunis",
+        "lat": 36.96509,
+        "lon": 10.18579,
+        "demande": 43,
+        "entrepot": "E04"
+      },
+      {
+        "id": "PDV028",
+        "ville": "Sousse",
+        "lat": 35.75478,
+        "lon": 10.62521,
+        "demande": 28,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV029",
+        "ville": "Kebili",
+        "lat": 33.64722,
+        "lon": 9.06767,
+        "demande": 36,
+        "entrepot": "E05"
+      },
+      {
+        "id": "PDV030",
+        "ville": "Siliana",
+        "lat": 36.03946,
+        "lon": 9.46118,
+        "demande": 25,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV031",
+        "ville": "Medenine",
+        "lat": 33.24325,
+        "lon": 10.57976,
+        "demande": 75,
+        "entrepot": "E05"
+      },
+      {
+        "id": "PDV032",
+        "ville": "Gafsa",
+        "lat": 34.54537,
+        "lon": 8.85955,
+        "demande": 35,
+        "entrepot": "E05"
+      },
+      {
+        "id": "PDV033",
+        "ville": "Nabeul",
+        "lat": 36.53419,
+        "lon": 10.64907,
+        "demande": 99,
+        "entrepot": "E01"
+      },
+      {
+        "id": "PDV034",
+        "ville": "Sfax",
+        "lat": 34.79533,
+        "lon": 10.68571,
+        "demande": 60,
+        "entrepot": "E03"
+      },
+      {
+        "id": "PDV035",
+        "ville": "Sfax",
+        "lat": 34.77538,
+        "lon": 10.7157,
+        "demande": 87,
+        "entrepot": "E03"
+      },
+      {
+        "id": "PDV036",
+        "ville": "Sousse",
+        "lat": 35.84344,
+        "lon": 10.57804,
+        "demande": 36,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV037",
+        "ville": "Ben Arous",
+        "lat": 36.78669,
+        "lon": 10.2386,
+        "demande": 69,
+        "entrepot": "E01"
+      },
+      {
+        "id": "PDV038",
+        "ville": "Tunis",
+        "lat": 36.70244,
+        "lon": 10.14594,
+        "demande": 80,
+        "entrepot": "E01"
+      },
+      {
+        "id": "PDV039",
+        "ville": "Mahdia",
+        "lat": 35.49832,
+        "lon": 11.00164,
+        "demande": 73,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV040",
+        "ville": "Tunis",
+        "lat": 36.80428,
+        "lon": 10.13104,
+        "demande": 47,
+        "entrepot": "E01"
+      },
+      {
+        "id": "PDV041",
+        "ville": "Zaghouan",
+        "lat": 36.45576,
+        "lon": 10.10397,
+        "demande": 23,
+        "entrepot": "E04"
+      },
+      {
+        "id": "PDV042",
+        "ville": "Sfax",
+        "lat": 34.75632,
+        "lon": 10.66674,
+        "demande": 48,
+        "entrepot": "E03"
+      },
+      {
+        "id": "PDV043",
+        "ville": "Sfax",
+        "lat": 34.80184,
+        "lon": 10.62475,
+        "demande": 19,
+        "entrepot": "E03"
+      },
+      {
+        "id": "PDV044",
+        "ville": "Gabes",
+        "lat": 33.87373,
+        "lon": 10.05453,
+        "demande": 98,
+        "entrepot": "E05"
+      },
+      {
+        "id": "PDV045",
+        "ville": "Ben Arous",
+        "lat": 36.70284,
+        "lon": 10.11142,
+        "demande": 68,
+        "entrepot": "E01"
+      },
+      {
+        "id": "PDV046",
+        "ville": "Sousse",
+        "lat": 35.77301,
+        "lon": 10.5308,
+        "demande": 54,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV047",
+        "ville": "Sousse",
+        "lat": 35.83231,
+        "lon": 10.55687,
+        "demande": 10,
+        "entrepot": "E02"
+      },
+      {
+        "id": "PDV048",
+        "ville": "Tataouine",
+        "lat": 32.86211,
+        "lon": 10.43627,
+        "demande": 96,
+        "entrepot": "E05"
+      },
+      {
+        "id": "PDV049",
+        "ville": "Tunis",
+        "lat": 36.88738,
+        "lon": 10.22739,
+        "demande": 86,
+        "entrepot": "E01"
+      },
+      {
+        "id": "PDV050",
+        "ville": "Ben Arous",
+        "lat": 36.66698,
+        "lon": 10.26711,
+        "demande": 20,
+        "entrepot": "E04"
+      }
+    ]
+  },
+  "source": "modifie"
+}
