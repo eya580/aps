@@ -1,0 +1,6 @@
+node_modules/
+client/dist/
+server/storage/
+results/
+.DS_Store
+*.log
