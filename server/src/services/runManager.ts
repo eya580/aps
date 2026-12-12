@@ -82,7 +82,7 @@ function executerTache(ri: RunInterne, t: Tache, m: DepotMatrices, seeds: number
     seeds,
   };
   return new Promise((resolve) => {
-    const w = new Worker(URL_WORKER, { workerData: { methode: t.methode, input } });
+    const w = new Worker(URL_WORKER, { workerData: { methode: t.methode, input }, execArgv: EXT === '.ts' ? ['--import', 'tsx'] : [] });
     ri.workers.add(w);
     let fini = false;
     const terminer = (f: Front) => {
